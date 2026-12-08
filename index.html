@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BUILD AI — Find Your Perfect Construction Partner</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="bg-orbs"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+
+  <header class="topbar">
+    <div class="logo">🏗️ BUILD <span>AI</span></div>
+    <div id="progress-wrap" class="progress-wrap"><div id="progress-bar" class="progress-bar"></div></div>
+  </header>
+
+  <main>
+    <!-- LANDING -->
+    <section id="step-landing" class="step active">
+      <div class="hero">
+        <h1>Build your dream home with <span class="grad">AI-powered</span> confidence</h1>
+        <p class="sub">Enter your land details, soil type and material preferences — BUILD AI calculates exact
+          material quantities (cement bags, steel, bricks…), prices everything, and recommends the right
+          construction company for you.</p>
+        <div id="resume-banner" class="resume-banner" style="display:none">
+          <span>You have a saved project.</span>
+          <button id="btn-resume" class="btn ghost small">View results →</button>
+        </div>
+        <button class="btn primary big" data-next>Get Started →</button>
+
+        <!-- animated construction scene (self-contained, no video files) -->
+        <div class="glass video-frame">
+          <svg viewBox="0 0 800 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#101736"/><stop offset="60%" stop-color="#1a1f4a"/><stop offset="100%" stop-color="#2a2160"/>
+              </linearGradient>
+              <linearGradient id="bldg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3d4f9e"/><stop offset="100%" stop-color="#2b3773"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="340" fill="url(#skyg)"/>
+            <circle class="sun" cx="92" cy="66" r="24" fill="#fbbf24" opacity="0.9"/>
+            <circle cx="92" cy="66" r="40" fill="#fbbf24" opacity="0.12"/>
+            <g fill="#fff">
+              <circle class="star" cx="200" cy="40" r="1.6"/><circle class="star" cx="320" cy="66" r="1.3"/>
+              <circle class="star" cx="470" cy="34" r="1.7"/><circle class="star" cx="600" cy="58" r="1.4"/>
+              <circle class="star" cx="710" cy="30" r="1.6"/><circle class="star" cx="390" cy="90" r="1.2"/>
+            </g>
+            <g class="cloud c1" fill="rgba(255,255,255,0.10)">
+              <ellipse cx="0" cy="70" rx="48" ry="14"/><ellipse cx="38" cy="60" rx="30" ry="11"/>
+            </g>
+            <g class="cloud c2" fill="rgba(255,255,255,0.08)">
+              <ellipse cx="0" cy="120" rx="60" ry="16"/><ellipse cx="46" cy="110" rx="34" ry="12"/>
+            </g>
+            <path class="bird b1" d="M0 0 q5 -5 10 0 q5 -5 10 0" stroke="rgba(255,255,255,0.5)" stroke-width="1.6" fill="none"/>
+            <path class="bird b2" d="M0 0 q4 -4 8 0 q4 -4 8 0" stroke="rgba(255,255,255,0.35)" stroke-width="1.4" fill="none"/>
+
+            <!-- skyline -->
+            <g fill="#131a38">
+              <rect x="0" y="210" width="52" height="130"/><rect x="58" y="238" width="42" height="102"/>
+              <rect x="106" y="222" width="36" height="118"/><rect x="620" y="228" width="50" height="112"/>
+              <rect x="676" y="198" width="58" height="142"/><rect x="740" y="242" width="60" height="98"/>
+            </g>
+            <g fill="#ffd166" opacity="0.55">
+              <rect class="win" x="10" y="224" width="6" height="6"/><rect class="win" x="30" y="248" width="6" height="6"/>
+              <rect class="win" x="688" y="212" width="6" height="6"/><rect class="win" x="708" y="236" width="6" height="6"/>
+              <rect class="win" x="632" y="244" width="6" height="6"/><rect class="win" x="754" y="256" width="6" height="6"/>
+            </g>
+
+            <!-- building under construction -->
+            <rect x="428" y="292" width="204" height="10" fill="#1f2a52"/>
+            <g class="floor f1"><rect x="440" y="252" width="180" height="40" fill="url(#bldg)" stroke="rgba(255,255,255,0.14)"/>
+              <rect x="452" y="262" width="16" height="14" fill="#ffd166" opacity="0.8"/><rect x="482" y="262" width="16" height="14" fill="#0e1430"/><rect x="512" y="262" width="16" height="14" fill="#ffd166" opacity="0.8"/><rect x="580" y="260" width="24" height="32" fill="#0e1430"/></g>
+            <g class="floor f2"><rect x="440" y="212" width="180" height="40" fill="url(#bldg)" stroke="rgba(255,255,255,0.14)"/>
+              <rect x="452" y="222" width="16" height="14" fill="#0e1430"/><rect x="482" y="222" width="16" height="14" fill="#ffd166" opacity="0.8"/><rect x="512" y="222" width="16" height="14" fill="#0e1430"/><rect x="582" y="222" width="16" height="14" fill="#ffd166" opacity="0.8"/></g>
+            <g class="floor f3"><rect x="440" y="172" width="180" height="40" fill="url(#bldg)" stroke="rgba(255,255,255,0.14)"/>
+              <rect x="452" y="182" width="16" height="14" fill="#ffd166" opacity="0.8"/><rect x="512" y="182" width="16" height="14" fill="#0e1430"/><rect x="582" y="182" width="16" height="14" fill="#0e1430"/></g>
+            <g class="floor f4"><rect x="440" y="132" width="180" height="40" fill="url(#bldg)" stroke="rgba(255,255,255,0.14)"/>
+              <line x1="450" y1="132" x2="450" y2="118" stroke="#8f9dd4" stroke-width="2"/>
+              <line x1="480" y1="132" x2="480" y2="120" stroke="#8f9dd4" stroke-width="2"/>
+              <line x1="510" y1="132" x2="510" y2="116" stroke="#8f9dd4" stroke-width="2"/></g>
+
+            <!-- crane -->
+            <g class="crane">
+              <rect x="298" y="138" width="12" height="162" fill="#f59e0b"/>
+              <line x1="298" y1="160" x2="310" y2="180" stroke="#c47d08" stroke-width="2"/>
+              <line x1="310" y1="160" x2="298" y2="180" stroke="#c47d08" stroke-width="2"/>
+              <line x1="298" y1="200" x2="310" y2="220" stroke="#c47d08" stroke-width="2"/>
+              <line x1="310" y1="200" x2="298" y2="220" stroke="#c47d08" stroke-width="2"/>
+              <line x1="298" y1="240" x2="310" y2="260" stroke="#c47d08" stroke-width="2"/>
+              <line x1="310" y1="240" x2="298" y2="260" stroke="#c47d08" stroke-width="2"/>
+              <g class="crane-arm">
+                <rect x="288" y="124" width="30" height="16" rx="3" fill="#fbbf24"/>
+                <line x1="304" y1="122" x2="560" y2="122" stroke="#f59e0b" stroke-width="5"/>
+                <line x1="304" y1="122" x2="240" y2="122" stroke="#f59e0b" stroke-width="5"/>
+                <rect x="226" y="116" width="26" height="14" fill="#c47d08"/>
+                <polyline points="320,122 340,110 360,122 380,110 400,122 420,110 440,122 460,110 480,122 500,110 520,122 540,110 556,122" fill="none" stroke="#fbbf24" stroke-width="2"/>
+                <g class="crane-load">
+                  <line x1="520" y1="124" x2="520" y2="168" stroke="#cbd5f5" stroke-width="1.6"/>
+                  <path d="M520 168 q0 7 6 7" stroke="#cbd5f5" stroke-width="2" fill="none"/>
+                  <rect x="506" y="175" width="30" height="18" rx="2" fill="url(#bldg)" stroke="rgba(255,255,255,0.25)"/>
+                </g>
+              </g>
+            </g>
+            <rect y="300" width="800" height="40" fill="#0d1330"/>
+            <line x1="0" y1="300" x2="800" y2="300" stroke="rgba(255,255,255,0.12)"/>
+          </svg>
+        </div>
+
+        <div class="hero-cards">
+          <div class="glass mini"><strong>💰</strong>Cost Estimation</div>
+          <div class="glass mini"><strong>🤖</strong>Gemini AI Analysis</div>
+          <div class="glass mini"><strong>🏢</strong>Company Matching</div>
+          <div class="glass mini"><strong>📄</strong>PDF Report</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGISTRATION -->
+    <section id="step-register" class="step">
+      <div class="glass panel">
+        <h2>👤 Tell us about yourself</h2>
+        <label>Full Name<input id="reg-name" type="text" placeholder="e.g. Akash Kumar" /></label>
+        <label>Phone Number<input id="reg-phone" type="tel" placeholder="e.g. 9876543210" /></label>
+        <label>Email<input id="reg-email" type="email" placeholder="e.g. you@example.com" /></label>
+        <p class="hint">🔒 Stored only in your browser (localStorage). Nothing is uploaded.</p>
+        <div class="nav"><button class="btn ghost" data-back>← Back</button><button class="btn primary" data-next>Continue →</button></div>
+      </div>
+    </section>
+
+    <!-- LAND DETAILS -->
+    <section id="step-land" class="step">
+      <div class="glass panel">
+        <h2>📐 Land details</h2>
+        <div class="row">
+          <label>Plot Length<input id="plot-length" type="number" min="1" placeholder="e.g. 40" /></label>
+          <label>Plot Width<input id="plot-width" type="number" min="1" placeholder="e.g. 30" /></label>
+          <label>Unit
+            <select id="plot-unit"><option value="ft">Feet</option><option value="m">Meters</option></select>
+          </label>
+        </div>
+        <p id="area-preview" class="area-preview"></p>
+        <div class="row">
+          <label>Facing Direction
+            <select id="plot-facing">
+              <option>East</option><option>West</option><option>North</option><option>South</option>
+              <option>North-East</option><option>North-West</option><option>South-East</option><option>South-West</option>
+            </select>
+          </label>
+          <label>Soil Type
+            <select id="plot-soil">
+              <option value="normal">Normal / Loamy</option>
+              <option value="sandy">Sandy</option>
+              <option value="rocky">Rocky</option>
+              <option value="clayey">Clayey</option>
+              <option value="blackcotton">Black Cotton</option>
+              <option value="unknown">Not sure</option>
+            </select>
+          </label>
+          <label>Location (optional)<input id="plot-location" type="text" placeholder="e.g. Bengaluru" /></label>
+        </div>
+        <p class="hint">🌍 Soil type affects the foundation design and cost. Pick "Not sure" if you haven't done a soil test.</p>
+        <div class="nav"><button class="btn ghost" data-back>← Back</button><button class="btn primary" data-next>Continue →</button></div>
+      </div>
+    </section>
+
+    <!-- REQUIREMENTS -->
+    <section id="step-requirements" class="step">
+      <div class="glass panel">
+        <h2>🏠 Construction requirements</h2>
+        <div class="row">
+          <label>Floors
+            <select id="req-floors"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+          </label>
+          <label>Bedrooms
+            <select id="req-bedrooms"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select>
+          </label>
+          <label>Bathrooms
+            <select id="req-bathrooms"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select>
+          </label>
+          <label>Kitchens
+            <select id="req-kitchen"><option selected>1</option><option>2</option></select>
+          </label>
+        </div>
+        <div class="checks">
+          <label class="check"><input id="req-parking" type="checkbox" /> 🚗 Parking</label>
+          <label class="check"><input id="req-garden" type="checkbox" /> 🌿 Garden</label>
+          <label class="check"><input id="req-balcony" type="checkbox" /> 🌇 Balcony</label>
+        </div>
+        <div class="nav"><button class="btn ghost" data-back>← Back</button><button class="btn primary" data-next>Continue →</button></div>
+      </div>
+    </section>
+
+    <!-- MATERIALS -->
+    <section id="step-materials" class="step">
+      <div class="glass panel">
+        <h2>🧱 Material preferences</h2>
+        <p class="hint">Pick a quality tier for each material — BUILD AI will calculate the exact quantities
+          (cement bags, steel kg, bricks…) and price them for you.</p>
+        <h3 class="mat-title">Material quality preferences</h3>
+        <div id="materials-grid" class="mat-grid">
+          <!-- one row per material -->
+          <div class="mat-row"><span>🏗️ Cement</span><div class="seg">
+            <label><input type="radio" name="mat-cement" value="basic" /><span>Basic</span></label>
+            <label><input type="radio" name="mat-cement" value="standard" checked /><span>Standard</span></label>
+            <label><input type="radio" name="mat-cement" value="premium" /><span>Premium</span></label></div></div>
+          <div class="mat-row"><span>🔩 Steel</span><div class="seg">
+            <label><input type="radio" name="mat-steel" value="basic" /><span>Basic</span></label>
+            <label><input type="radio" name="mat-steel" value="standard" checked /><span>Standard</span></label>
+            <label><input type="radio" name="mat-steel" value="premium" /><span>Premium</span></label></div></div>
+          <div class="mat-row"><span>🧱 Bricks</span><div class="seg">
+            <label><input type="radio" name="mat-bricks" value="basic" /><span>Basic</span></label>
+            <label><input type="radio" name="mat-bricks" value="standard" checked /><span>Standard</span></label>
+            <label><input type="radio" name="mat-bricks" value="premium" /><span>Premium</span></label></div></div>
+          <div class="mat-row"><span>🪵 Wood</span><div class="seg">
+            <label><input type="radio" name="mat-wood" value="basic" /><span>Basic</span></label>
+            <label><input type="radio" name="mat-wood" value="standard" checked /><span>Standard</span></label>
+            <label><input type="radio" name="mat-wood" value="premium" /><span>Premium</span></label></div></div>
+          <div class="mat-row"><span>◻️ Tiles</span><div class="seg">
+            <label><input type="radio" name="mat-tiles" value="basic" /><span>Basic</span></label>
+            <label><input type="radio" name="mat-tiles" value="standard" checked /><span>Standard</span></label>
+            <label><input type="radio" name="mat-tiles" value="premium" /><span>Premium</span></label></div></div>
+          <div class="mat-row"><span>🎨 Paint</span><div class="seg">
+            <label><input type="radio" name="mat-paint" value="basic" /><span>Basic</span></label>
+            <label><input type="radio" name="mat-paint" value="standard" checked /><span>Standard</span></label>
+            <label><input type="radio" name="mat-paint" value="premium" /><span>Premium</span></label></div></div>
+        </div>
+        <div class="nav"><button class="btn ghost" data-back>← Back</button><button class="btn primary" data-next>Run AI Analysis 🤖</button></div>
+      </div>
+    </section>
+
+    <!-- AI ANALYSIS -->
+    <section id="step-analysis" class="step">
+      <div class="glass panel center analysis-panel">
+        <svg class="house-svg" viewBox="0 0 200 160" aria-hidden="true">
+          <path class="house-path" pathLength="100" d="M30 142 V80 L100 28 L170 80 V142 Z" fill="none" stroke="#6c8cff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+          <path class="house-path p2" pathLength="100" d="M82 142 V104 H118 V142 M48 92 h22 v18 h-22 Z M130 92 h22 v18 h-22 Z" fill="none" stroke="#8f6cff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+        </svg>
+        <div id="analysis-pct" class="analysis-pct">0%</div>
+        <h2>AI is analyzing your project…</h2>
+        <p id="analysis-line" class="analysis-line">Calculating land area…</p>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="step-results" class="step">
+      <div id="ai-banner" class="feas-banner feas-ok"></div>
+      <div class="glass panel">
+        <h2>📊 Cost estimate</h2>
+        <div id="estimate-summary" class="stats"></div>
+      </div>
+      <div class="glass panel">
+        <h2>🧾 Bill of quantities <span class="demo-chip">seeded prices</span></h2>
+        <div class="table-wrap"><table id="boq-table" class="price-table"></table></div>
+      </div>
+      <h2 class="list-title">🏢 Recommended companies <span class="demo-chip">demo data</span></h2>
+      <div id="company-list" class="company-list"></div>
+      <div class="nav wide">
+        <button class="btn ghost" id="btn-restart">↺ New project</button>
+        <button class="btn ghost" id="btn-compare">⚖️ Compare companies</button>
+        <button class="btn primary" id="btn-report">View final report →</button>
+      </div>
+    </section>
+
+    <!-- REPORT -->
+    <section id="step-report" class="step">
+      <div class="glass panel report" id="report-body"></div>
+      <div class="nav wide no-print">
+        <button class="btn ghost" data-back>← Back to results</button>
+        <button class="btn ghost" id="btn-save">💾 Save project</button>
+        <button class="btn primary" id="btn-pdf">⬇️ Download PDF</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- COMPARE MODAL -->
+  <div id="compare-modal" class="modal">
+    <div class="glass modal-box">
+      <div class="modal-head"><h2>⚖️ Company comparison</h2><button id="btn-close-compare" class="btn ghost small">✕</button></div>
+      <div class="table-wrap"><table id="compare-table" class="price-table"></table></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <footer class="foot no-print">BUILD AI · MVP demo — companies and prices are sample data, estimates are indicative.</footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/gemini.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
